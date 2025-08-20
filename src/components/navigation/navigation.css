@@ -1,0 +1,7 @@
+.navigation {
+  height: 48px;
+  background-color: aliceblue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

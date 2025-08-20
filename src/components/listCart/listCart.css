@@ -1,0 +1,6 @@
+.list-cart {
+  flex: 1;
+  background-color: pink;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
